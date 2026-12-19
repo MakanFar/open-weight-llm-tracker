@@ -1,9 +1,28 @@
 {
   "source": "https://github.com/MakanFar/open-weight-llm-tracker",
   "license": "CC-BY-4.0",
-  "generated": "2026-12-11",
-  "count": 72,
+  "generated": "2026-12-19",
+  "count": 73,
   "models": [
+    {
+      "name": "Inkling-2-Mini",
+      "hf_repo": "thinkingmachines/Inkling-2-Mini",
+      "developer": "thinkingmachines",
+      "release_date": "2026-11-17",
+      "params_total_b": 26.4,
+      "params_active_b": 3.4,
+      "params_active_source": "3.4B active",
+      "architecture": "moe",
+      "context_window": 1048576,
+      "modality": "multimodal",
+      "license": "apache-2.0",
+      "commercial_use": true,
+      "commercial_use_verified": false,
+      "license_notes": "AUTO-DISCOVERED — verify license terms.",
+      "weights_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "arena_rank": null,
+      "aa_index": null
+    },
     {
       "name": "Inkling-2-Small",
       "hf_repo": "thinkingmachines/Inkling-2-Small",
