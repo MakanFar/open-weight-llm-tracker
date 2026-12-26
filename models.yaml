@@ -1246,3 +1246,35 @@ models:
     params_active_source: 594B total, 17B active
     params_total_stated_b: 594.0
     commercial_use_verified: false
+
+  - name: Qwen4-35B-A3B
+    hf_repo: Qwen/Qwen4-35B-A3B
+    developer: Qwen
+    release_date: 2026-12-03
+    params_total_b: 56.8
+    params_active_b: 3.0
+    architecture: moe
+    context_window: 1048576
+    modality: multimodal
+    license: apache-2.0
+    commercial_use: true
+    license_notes: AUTO-DISCOVERED — verify license terms.
+    weights_url: https://huggingface.co/Qwen/Qwen4-35B-A3B
+    params_active_source: 3B activated
+    commercial_use_verified: false
+
+  - name: Inkling-2-Mini
+    hf_repo: thinkingmachines/Inkling-2-Mini
+    developer: thinkingmachines
+    release_date: 2026-11-17
+    params_total_b: 26.4
+    params_active_b: 3.4
+    architecture: moe
+    context_window: 1048576
+    modality: multimodal
+    license: apache-2.0
+    commercial_use: true
+    license_notes: AUTO-DISCOVERED — verify license terms.
+    weights_url: https://huggingface.co/thinkingmachines/Inkling-2-Mini
+    params_active_source: 3.4B active
+    commercial_use_verified: false
